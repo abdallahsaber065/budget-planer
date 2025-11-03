@@ -1,0 +1,8 @@
+{
+  "name": "FinanceAI",
+  "description": "A smart personal finance tracker powered by Gemini to analyze expenses from text, voice, images, and video.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
